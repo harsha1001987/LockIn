@@ -51,7 +51,7 @@ export default function Home() {
 
             {/* Secondary Button: Sharp outline */}
             <Link
-              href="/about"
+              href="/learn-more"
               className="px-10 py-4 bg-transparent border border-white/20 text-[#F2F2F2] font-bold text-[11px] tracking-[0.2em] uppercase transition-all duration-300 hover:border-white/60 hover:bg-white/5 w-full sm:w-auto text-center rounded-none"
             >
               Learn More

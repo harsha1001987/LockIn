@@ -85,10 +85,10 @@ export default function DebtAndPlanning() {
                         ← Previous: Budgeting Systems
                     </Link>
                     <Link
-                        href="/discipline/overview"
+                        href="/finance/understanding-debt"
                         className="px-8 py-3.5 bg-[#1E4D3A] text-white text-[13px] font-bold tracking-wide uppercase hover:bg-[#16382b] transition-colors rounded-[4px] order-1 md:order-2 w-full md:w-auto text-center"
                     >
-                        Next Hub: Discipline
+                        Continue to Understanding Debt
                     </Link>
                 </div>
 

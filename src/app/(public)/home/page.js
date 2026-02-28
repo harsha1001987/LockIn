@@ -1,17 +1,37 @@
 "use client";
 
-import React from "react";
+import React, { useState } from "react";
 import Link from "next/link";
+import { useRouter } from "next/navigation"; 
+import LoadingOverlay from "../../components/LoadingOverlay";
 
 export default function HomeLanding() {
+    const [isLoading, setIsLoading] = useState(false);
+    const router = useRouter(); 
+
+    const handleStartPath = (e) => {
+        e.preventDefault(); 
+        
+        // 1. Immediately show the loading overlay
+        setIsLoading(true); 
+        
+        // 2. Wait just a moment for React to render the overlay, then route.
+        // Even 500ms is enough to make the transition feel deliberate and smooth.
+        setTimeout(() => {
+            router.push("/stocks/overview"); 
+        }, 2000); 
+    };
+
     return (
         <div className="min-h-screen bg-[#F9F9F8] text-[#2B2F36] font-sans selection:bg-[#1E4D3A] selection:text-white">
+
+            {/* This will now render properly before the page changes */}
+            <LoadingOverlay isVisible={isLoading} /> 
 
             <main className="w-full flex flex-col items-center">
 
                 {/* ── SECTION 1 – BRAND PHILOSOPHY ── */}
                 <section className="w-full max-w-[1200px] px-6 py-28 md:py-32 flex flex-col items-center text-center relative">
-                    {/* Section Label */}
                     <span style={{
                         fontSize: "10px",
                         fontWeight: 700,
@@ -38,7 +58,6 @@ export default function HomeLanding() {
                 {/* ── SECTION 2 – THREE PILLARS ── */}
                 <section className="w-full bg-white border-y border-[#E5E7EB]/40">
                     <div className="max-w-[1200px] mx-auto px-6 py-24 lg:py-32">
-                        {/* Section Label */}
                         <div className="text-center mb-12">
                             <span style={{
                                 fontSize: "10px",
@@ -154,7 +173,6 @@ export default function HomeLanding() {
 
                 {/* ── SECTION 3 – STRUCTURED LEARNING PATH ── */}
                 <section className="w-full bg-[#F2F3F4] text-center px-6 py-24 lg:py-32 flex flex-col items-center">
-                    {/* Section Label */}
                     <span style={{
                         fontSize: "10px",
                         fontWeight: 700,
@@ -170,7 +188,6 @@ export default function HomeLanding() {
                     <h2 className="text-3xl font-bold tracking-tight text-[#2B2F36] mb-4">
                         Structured Progression.
                     </h2>
-                    {/* Brass underline accent */}
                     <div style={{ width: "40px", height: "1px", background: "#C4A35A", margin: "0 auto 40px auto" }} />
 
                     <div className="w-full max-w-[800px] flex flex-col items-center relative mb-16">
@@ -219,12 +236,12 @@ export default function HomeLanding() {
                         Progress linearly from basic principles to advanced strategic implementation. We strip away the noise so you can focus on building true <span style={{ color: "#C4A35A" }}>competence</span>.
                     </p>
 
-                    <Link
-                        href="/signup"
+                    <button
+                        onClick={handleStartPath}
                         className="px-10 py-4 bg-[#1E4D3A] text-white text-[12px] font-bold tracking-wide uppercase hover:bg-[#16382b] transition-colors rounded-[4px]"
                     >
                         Start the Path
-                    </Link>
+                    </button>
                 </section>
 
                 {/* Brass Divider */}
@@ -232,7 +249,6 @@ export default function HomeLanding() {
 
                 {/* ── SECTION 4 – WHY LOCKIN IS DIFFERENT ── */}
                 <section className="w-full bg-white px-6 py-24 lg:py-32 flex flex-col items-center">
-                    {/* Section Label */}
                     <span style={{
                         fontSize: "10px",
                         fontWeight: 700,
@@ -248,7 +264,6 @@ export default function HomeLanding() {
                     <h2 className="text-3xl font-bold tracking-tight text-[#2B2F36] mb-4">
                         Why LockIn.
                     </h2>
-                    {/* Brass underline accent */}
                     <div style={{ width: "40px", height: "1px", background: "#C4A35A", margin: "0 auto 40px auto" }} />
 
                     <div className="max-w-[800px] w-full mx-auto">
@@ -314,8 +329,16 @@ export default function HomeLanding() {
                             © {new Date().getFullYear()} LockIn
                         </p>
                         <span style={{ width: "3px", height: "3px", borderRadius: "50%", background: "#C4A35A", display: "inline-block" }} />
-                        <p className="text-[13px] text-[#7A7F87]">
-                            Institutional discipline for the individual.
+                        <p className="text-[11px] text-[#7A7F87] tracking-wider flex items-center gap-2">
+                            ENGINEERED BY 
+                            <span className="flex items-center gap-2 px-3 py-1.5 bg-[#FFFFFF] border border-[#E5E7EB] rounded-md ml-1 shadow-sm">
+                                <img 
+                                    src="/BasculeLogo.png" 
+                                    alt="Bascule Logo" 
+                                    className="h-4.5 w-auto object-contain opacity-80" 
+                                />
+                                <span className="text-[#2B2F36] font-bold tracking-[0.1em]">BASCULE</span>
+                            </span>
                         </p>
                     </div>
                 </div>

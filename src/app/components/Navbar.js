@@ -2,13 +2,19 @@
 
 import React, { useState, useEffect, useRef } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation"; // 1. Import usePathname
 import { motion, AnimatePresence } from "framer-motion";
 
 export default function Navbar() {
+    const pathname = usePathname(); // 2. Get the current URL
+    
     const [scrolled, setScrolled] = useState(false);
     const [scrollProgress, setScrollProgress] = useState(0);
     const [activeDropdown, setActiveDropdown] = useState(null);
     const dropdownTimeout = useRef(null);
+
+    // 3. Define the routes where the Navbar should NOT render
+    const hiddenRoutes = ["/", "/learn-more", "/login", "/signup"];
 
     useEffect(() => {
         const handleScroll = () => {
@@ -35,6 +41,11 @@ export default function Navbar() {
     const handleMouseLeave = () => {
         dropdownTimeout.current = setTimeout(() => setActiveDropdown(null), 120);
     };
+
+    // 4. If the current URL is in the hidden list, don't render anything
+    if (hiddenRoutes.includes(pathname)) {
+        return null;
+    }
 
     const navItems = [
         {
@@ -65,6 +76,14 @@ export default function Navbar() {
                 { label: "Emotional Control", href: "/discipline/emotional-control" },
                 { label: "Decision Systems", href: "/discipline/decision-making" },
                 { label: "Long-Term Thinking", href: "/discipline/long-term" },
+            ],
+        },
+        {
+            title: "Crashes",
+            menuKey: "crashes",
+            items: [
+                { label: "Crash Mechanics", href: "/crashes/crash-mechanics" },
+                { label: "Decision Simulator", href: "/crashes/decision-simulator" },
             ],
         },
     ];

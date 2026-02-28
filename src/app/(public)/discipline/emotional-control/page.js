@@ -83,10 +83,10 @@ export default function EmotionalControl() {
                         ← Back to Discipline
                     </Link>
                     <Link
-                        href="/discipline/decision-making"
+                        href="/discipline/emotional-triggers"
                         className="px-8 py-3.5 bg-[#1E4D3A] text-white text-[13px] font-bold tracking-wide uppercase hover:bg-[#16382b] transition-colors rounded-[4px] order-1 md:order-2 w-full md:w-auto text-center"
                     >
-                        Next Lesson
+                        Continue to Emotional Triggers
                     </Link>
                 </div>
 

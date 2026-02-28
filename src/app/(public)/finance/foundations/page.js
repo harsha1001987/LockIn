@@ -95,10 +95,10 @@ export default function FinancialFoundations() {
                         ← Back to Personal Finance
                     </Link>
                     <Link
-                        href="/finance/budgeting"
+                        href="/finance/net-worth"
                         className="px-8 py-3.5 bg-[#1E4D3A] text-white text-[13px] font-bold tracking-wide uppercase hover:bg-[#16382b] transition-colors rounded-[4px] order-1 md:order-2 w-full md:w-auto text-center"
                     >
-                        Next Lesson
+                        Continue to Net Worth & Financial Position
                     </Link>
                 </div>
 

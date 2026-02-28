@@ -34,11 +34,11 @@ export default function FinanceOverview() {
                             </li>
                             <li className="text-[13px] text-[#7A7F87] flex items-center gap-3">
                                 <span className="w-1 h-1 bg-[#1E4D3A]/60 rounded-full"></span>
-                                Fixed vs variable expenses
+                                Net worth & financial position
                             </li>
                             <li className="text-[13px] text-[#7A7F87] flex items-center gap-3">
                                 <span className="w-1 h-1 bg-[#1E4D3A]/60 rounded-full"></span>
-                                Cash flow awareness
+                                Income stability & emergency funds
                             </li>
                         </ul>
                         <Link
@@ -61,15 +61,15 @@ export default function FinanceOverview() {
                         <ul className="space-y-3 mb-10 flex-grow">
                             <li className="text-[13px] text-[#7A7F87] flex items-center gap-3">
                                 <span className="w-1 h-1 bg-[#1E4D3A]/60 rounded-full"></span>
-                                Budget frameworks
+                                Budget frameworks that work
                             </li>
                             <li className="text-[13px] text-[#7A7F87] flex items-center gap-3">
                                 <span className="w-1 h-1 bg-[#1E4D3A]/60 rounded-full"></span>
-                                Emergency funds
+                                Building a saving system
                             </li>
                             <li className="text-[13px] text-[#7A7F87] flex items-center gap-3">
                                 <span className="w-1 h-1 bg-[#1E4D3A]/60 rounded-full"></span>
-                                Saving discipline
+                                Automating & compounding
                             </li>
                         </ul>
                         <Link
@@ -92,15 +92,15 @@ export default function FinanceOverview() {
                         <ul className="space-y-3 mb-10 flex-grow">
                             <li className="text-[13px] text-[#7A7F87] flex items-center gap-3">
                                 <span className="w-1 h-1 bg-[#1E4D3A]/60 rounded-full"></span>
-                                Good vs bad debt
+                                Understanding debt properly
                             </li>
                             <li className="text-[13px] text-[#7A7F87] flex items-center gap-3">
                                 <span className="w-1 h-1 bg-[#1E4D3A]/60 rounded-full"></span>
-                                Interest awareness
+                                Snowball vs avalanche methods
                             </li>
                             <li className="text-[13px] text-[#7A7F87] flex items-center gap-3">
                                 <span className="w-1 h-1 bg-[#1E4D3A]/60 rounded-full"></span>
-                                Financial planning horizon
+                                Long-term financial planning
                             </li>
                         </ul>
                         <Link

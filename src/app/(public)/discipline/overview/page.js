@@ -30,15 +30,15 @@ export default function DisciplineOverview() {
                         <ul className="space-y-3 mb-10 flex-grow">
                             <li className="text-[13px] text-[#7A7F87] flex items-center gap-3">
                                 <span className="w-1 h-1 bg-[#1E4D3A]/60 rounded-full"></span>
-                                Fear vs rational caution
+                                Understanding emotional triggers
                             </li>
                             <li className="text-[13px] text-[#7A7F87] flex items-center gap-3">
                                 <span className="w-1 h-1 bg-[#1E4D3A]/60 rounded-full"></span>
-                                Greed vs opportunity
+                                Emotional regulation framework
                             </li>
                             <li className="text-[13px] text-[#7A7F87] flex items-center gap-3">
                                 <span className="w-1 h-1 bg-[#1E4D3A]/60 rounded-full"></span>
-                                Reaction vs response
+                                Fear vs rational response
                             </li>
                         </ul>
                         <Link
@@ -61,15 +61,15 @@ export default function DisciplineOverview() {
                         <ul className="space-y-3 mb-10 flex-grow">
                             <li className="text-[13px] text-[#7A7F87] flex items-center gap-3">
                                 <span className="w-1 h-1 bg-[#1E4D3A]/60 rounded-full"></span>
-                                Decision frameworks
+                                Checklists & decision trees
                             </li>
                             <li className="text-[13px] text-[#7A7F87] flex items-center gap-3">
                                 <span className="w-1 h-1 bg-[#1E4D3A]/60 rounded-full"></span>
-                                Pre-commitment rules
+                                Probabilistic thinking
                             </li>
                             <li className="text-[13px] text-[#7A7F87] flex items-center gap-3">
                                 <span className="w-1 h-1 bg-[#1E4D3A]/60 rounded-full"></span>
-                                Reviewing outcomes
+                                Position sizing & risk management
                             </li>
                         </ul>
                         <Link
@@ -92,15 +92,15 @@ export default function DisciplineOverview() {
                         <ul className="space-y-3 mb-10 flex-grow">
                             <li className="text-[13px] text-[#7A7F87] flex items-center gap-3">
                                 <span className="w-1 h-1 bg-[#1E4D3A]/60 rounded-full"></span>
-                                Delayed gratification
+                                Time horizon & compounding
                             </li>
                             <li className="text-[13px] text-[#7A7F87] flex items-center gap-3">
                                 <span className="w-1 h-1 bg-[#1E4D3A]/60 rounded-full"></span>
-                                Compounding behavior
+                                10-year mental framework
                             </li>
                             <li className="text-[13px] text-[#7A7F87] flex items-center gap-3">
                                 <span className="w-1 h-1 bg-[#1E4D3A]/60 rounded-full"></span>
-                                Avoiding short-term noise
+                                Stability over excitement
                             </li>
                         </ul>
                         <Link
